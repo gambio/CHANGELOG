@@ -1,7 +1,43 @@
 ---
 module: xrechnung
-title: XRechnung
+title: XRechnung und ZUGFeRD
 ---
+
+## 2.2.3
+
+**DE**
+- Das Modul heißt jetzt „XRechnung und ZUGFeRD“ und ist keine Beta-Version mehr. Einstellungen und Modulstatus bleiben beim Update erhalten
+- Eine XRechnung wird jetzt für jede Bestellung eines Geschäftskunden erstellt: bei Firmenname, USt-IdNr. oder Status als Gewerbetreibender
+- Eine XRechnung wird jetzt nur erstellt, wenn Shop und Rechnungsadresse in Deutschland liegen, wie es die E-Rechnungspflicht vorsieht
+- Die Bestellübersicht zeigt im Bereich XRechnung jetzt an, warum keine XRechnung erstellt wird und was zu tun ist
+- Neue Einstellung „Zahlungsziel in Tagen (Zahlart Rechnung)“: Das Fälligkeitsdatum ist das Rechnungsdatum plus diese Anzahl Tage, bei leerem Feld enthält die XRechnung kein Fälligkeitsdatum
+- Als Lieferdatum steht in der XRechnung jetzt der Tag, an dem die Bestellung zuletzt den Status „Versendet“ erhalten hat
+- In der ersten Adresszeile von Verkäufer und Käufer stehen jetzt Straße und Hausnummer, ein Adresszusatz in der zweiten Zeile
+- Der Ansprechpartner des Käufers steht jetzt im Kontaktfeld der XRechnung
+- Das Feld „Steuer ID“ in den Moduleinstellungen heißt jetzt „Steuernummer“. Gespeicherte Werte bleiben erhalten
+- Die E-Mail mit der XRechnung an die Leitweg-E-Mail-Adresse wird jetzt zuverlässig versendet
+- Leitweg-ID und Leitweg-E-Mail werden jetzt genau so gespeichert, wie sie eingegeben wurden
+- Die Registrierung im Shop funktioniert jetzt auch zusammen mit anderen Modulen, die die Registrierung anpassen
+- Nach einem Eingabefehler in der Gast-Registrierung zeigt der Shop jetzt wieder das Formular mit dem Hinweis auf das betroffene Feld
+- Alle Änderungen an der XRechnung gelten auch für die in die PDF-Rechnung eingebettete XML (ZUGFeRD)
+- Sicherheit: Die Sicherheit des Moduls wurde verbessert
+
+**EN**
+- The module is now called "XRechnung and ZUGFeRD" and is no longer a beta version. Settings and module status are kept on update
+- An XRechnung is now created for every order of a business customer: with a company name, a VAT ID or the tradesperson status
+- An XRechnung is now only created when the shop and the billing address are in Germany, as the e-invoicing obligation requires
+- The order page's XRechnung section now shows why no XRechnung is created and what to do
+- New setting "Payment term in days (payment method invoice)": the due date is the invoice date plus this number of days, with an empty field the XRechnung has no due date
+- The delivery date in the XRechnung is now the day the order last got the status "Dispatched"
+- The first address line of seller and buyer now contains street and house number, an address addition goes into the second line
+- The buyer's contact person is now written into the XRechnung's contact field
+- The field "Tax ID Number" in the module settings is now called "Tax number". Saved values are kept
+- The e-mail with the XRechnung to the Leitweg e-mail address is now sent reliably
+- The Leitweg-ID and Leitweg e-mail are now saved exactly as entered
+- Registration in the shop now also works together with other modules that customise the registration
+- After an input error in the guest registration, the shop shows the form again with a note on the affected field
+- All changes to the XRechnung also apply to the XML embedded in the PDF invoice (ZUGFeRD)
+- Security: the security of the module has been improved
 
 ## 2.1.5
 
